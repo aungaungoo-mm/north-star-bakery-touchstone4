@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="North Star Bakery — handmade breads, pastries, and cakes for our neighborhood.">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="180">
+    <h1>Freshly Baked Products</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact and Pre-orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Made for everyday moments and special occasions</h2>
+      <p>Browse our main product categories below. Items and availability may vary by day. Contact us for current selections, price details, and pre-order arrangements. North Star Bakery does not offer online checkout through this website.</p>
+    </section>
+
+    <section aria-labelledby="bread-heading">
+      <h2 id="bread-heading">Breads</h2>
+      <img src="images/bakery-bread_c.png" alt="Freshly baked artisan bread from North Star Bakery" width="520">
+      <p>Enjoy fresh loaves for breakfast, sandwiches, and family meals. Contact us for current bread prices and availability.</p>
+      <button type="button" class="favorite-button" data-product-id="breads" aria-pressed="false">♡ Add to Favourites</button>
+    </section>
+
+    <section aria-labelledby="pastry-heading">
+      <h2 id="pastry-heading">Pastries</h2>
+      <p>Choose a sweet or savory pastry to enjoy with your morning coffee or as an afternoon treat. Contact us for current pastry prices and availability.</p>
+      <button type="button" class="favorite-button" data-product-id="pastries" aria-pressed="false">♡ Add to Favourites</button>
+    </section>
+
+    <section aria-labelledby="cake-heading">
+      <h2 id="cake-heading">Cakes</h2>
+      <p>Our cakes are suitable for birthdays, gatherings, and other celebrations. Contact us for current cake prices and availability. Please contact us in advance to discuss size, design, and pickup arrangements.</p>
+      <button type="button" class="favorite-button" data-product-id="cakes" aria-pressed="false">♡ Add to Favourites</button>
+    </section>
+
+    <section id="favorites-section" aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your Favourite Products</h2>
+      <p id="favorites-status" role="status" aria-live="polite">You have not saved any favourites yet.</p>
+      <ul id="favorites-list"></ul>
+      <button type="button" id="clear-favorites" hidden>Clear all favourites</button>
+    </section>
+
+    <figure>
+      <img src="images/bakery-signature-loaf_c.png" alt="North Star Bakery's signature loaf with a golden crust" width="640">
+      <figcaption>Our Signature Loaf — a bakery favorite made for sharing.</figcaption>
+    </figure>
+    <p>Have a question about ingredients or availability? <a href="contact.html">Send us an inquiry</a>.</p>
+  </main>
+  <footer>
+    <p>North Star Bakery · Contact the bakery for current location details</p>
+    <p>Please contact the bakery for current opening hours.</p>
+    <p><a href="contact.html">Contact us about a pre-order</a></p>
+    <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
