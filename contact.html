@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and Pre-orders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="North Star Bakery — handmade breads, pastries, and cakes for our neighborhood.">
+</head>
+<body>
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="180">
+    <h1>Contact Us or Request a Pre-order</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact and Pre-orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="contact-intro-heading">
+      <h2 id="contact-intro-heading">We are happy to help</h2>
+      <p>Use the form below for a pre-order request or a general question. Submitting this form is a request only; please wait for confirmation from the bakery before assuming an order is accepted.</p>
+      <p>For current location details and opening hours, please contact the bakery. Use the form below to send an inquiry or pre-order request.</p>
+    </section>
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Inquiry and pre-order form</h2>
+      <p>This is a website structure demonstration. The form does not send a real order; please wait for the bakery to confirm any request.</p>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Your contact details</legend>
+          <p>
+            <label for="customer-name">Name (required)</label><br>
+            <input type="text" id="customer-name" name="name" autocomplete="name" required>
+          </p>
+          <p>
+            <label for="customer-email">Email address (required)</label><br>
+            <input type="email" id="customer-email" name="email" autocomplete="email" required>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Your request</legend>
+          <p>
+            <label for="pickup-date">Preferred pickup date (required)</label><br>
+            <input type="date" id="pickup-date" name="pickup-date" required>
+          </p>
+          <fieldset>
+            <legend>Request type (required)</legend>
+            <input type="radio" id="preorder" name="request-type" value="pre-order" required>
+            <label for="preorder">Pre-order request</label><br>
+            <input type="radio" id="question" name="request-type" value="general-question">
+            <label for="question">General question</label>
+          </fieldset>
+          <p>
+            <label for="item-details">Item details</label><br>
+            <textarea id="item-details" name="item-details" rows="5" cols="40" placeholder="Tell us the item, quantity, size, or other details."></textarea>
+          </p>
+          <p>
+            <label for="allergy-notes">Allergy notes or dietary questions</label><br>
+            <textarea id="allergy-notes" name="allergy-notes" rows="4" cols="40" placeholder="List any allergies or ingredient questions."></textarea>
+          </p>
+        </fieldset>
+        <p><button type="submit">Submit sample request</button></p>
+      </form>
+      <p>Please do not assume an order is confirmed until the bakery contacts you.</p>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery · Contact the bakery for current location details</p>
+    <p>Please contact the bakery for current opening hours.</p>
+    <p><a href="contact.html">Contact us about a pre-order</a></p>
+    <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
